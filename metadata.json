@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Gold",
+  "description": "Trusted Gold Testing & Hallmark Verification Center in Narayanganj, Bangladesh, utilizing advanced XRF spectrometry for precise, non-destructive precious metal analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
